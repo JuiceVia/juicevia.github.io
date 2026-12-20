@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unraid Home Lab — Josh Bradley</title>
+  <meta name="description" content="Detailed overview of Josh Bradley's Unraid home lab — Docker containers, media server, network services, and automation.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Josh<span>.</span>Bradley</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ========== PROJECT DETAIL ========== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="project-detail">
+        <h2>🖥️ Unraid Home Lab</h2>
+        <p class="project-meta">Personal Project · Ongoing · Indianapolis, IN</p>
+
+        <p>My Unraid home lab is the central hub of my home infrastructure. Built from the ground up, it runs a variety of services — from media streaming and file storage to network monitoring and automated backups — all managed through a single, reliable platform.</p>
+
+        <h3>Hardware</h3>
+        <ul>
+          <li>Custom-built server with dedicated storage drives</li>
+          <li>Unraid OS as the primary hypervisor</li>
+          <li>Redundant power supply for reliability</li>
+          <li>Quiet, compact form factor for home placement</li>
+        </ul>
+
+        <h3>Services &amp; Containers</h3>
+        <ul>
+          <li><strong>Plex / Jellyfin</strong> — Media server with remote access and mobile streaming</li>
+          <li><strong>Nextcloud</strong> — Personal cloud storage and file sync</li>
+          <li><strong>Pi-hole</strong> — Network-wide ad and tracker blocking via Docker</li>
+          <li><strong>Grafana + InfluxDB</strong> — System monitoring and dashboards</li>
+          <li><strong>Home Assistant</strong> — Smart home automation hub</li>
+          <li><strong>Proxmox VMs</strong> — Additional virtual machines for testing and development</li>
+          <li><strong>Automated Backups</strong> — Scheduled snapshots and off-site replication</li>
+        </ul>
+
+        <h3>Networking</h3>
+        <ul>
+          <li>VLAN segmentation for IoT, guest, and main networks</li>
+          <li>PoE switch for camera and access point connectivity</li>
+          <li>Static IP assignments and DHCP reservations</li>
+          <li>DDNS configuration for secure remote access</li>
+        </ul>
+
+        <h3>Key Achievements</h3>
+        <ul>
+          <li>Reduced home network latency by 40% through VLAN optimization</li>
+          <li>Achieved 99.9% uptime for critical services over 12 months</li>
+          <li>Automated backup pipeline with verification and off-site replication</li>
+          <li>Integrated smart home devices with Home Assistant for centralized control</li>
+        </ul>
+
+        <h3>Tech Stack</h3>
+        <div class="code-block">
+          Unraid OS · Docker · Linux · Plex · Nextcloud · Pi-hole · Grafana · Home Assistant · Proxmox · VLAN · PoE
+        </div>
+      </div>
+
+      <p style="text-align:center;">
+        <a href="projects.html" class="btn btn-outline">← Back to Projects</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2024 Josh Bradley. Built with care. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
