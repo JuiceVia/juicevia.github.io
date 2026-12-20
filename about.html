@@ -17,7 +17,7 @@
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="about.html" class="active">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><button class="theme-toggle" id="themeToggle" title="Toggle light mode">🌙</button></li>
+                <li><button type="button" class="theme-toggle" id="themeToggle" title="Toggle light mode">🌙</button></li>
             </ul>
         </div>
     </nav>
@@ -88,20 +88,24 @@
         </div>
     </footer>
 
+</body>
     <script>
-        const toggle = document.getElementById('themeToggle');
-        const body = document.body;
-        const saved = localStorage.getItem('theme');
-        if (saved === 'light') {
-            body.classList.add('light-mode');
-            toggle.textContent = '☀️';
-        }
-        toggle.addEventListener('click', () => {
-            body.classList.toggle('light-mode');
-            const isLight = body.classList.contains('light-mode');
-            toggle.textContent = isLight ? '☀️' : '🌙';
-            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.getElementById('themeToggle');
+            if (!toggle) return;
+            const body = document.body;
+            const saved = localStorage.getItem('theme');
+            if (saved === 'light') {
+                body.classList.add('light-mode');
+                toggle.textContent = '☀️';
+            }
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                body.classList.toggle('light-mode');
+                const isLight = body.classList.contains('light-mode');
+                toggle.textContent = isLight ? '☀️' : '🌙';
+                localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            });
         });
     </script>
-</body>
 </html>
