@@ -1,102 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Josh Bradley</title>
-  <meta name="description" content="Projects and work by Josh Bradley — IT specialist and home lab enthusiast.">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Josh Bradley</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- ========== HEADER ========== -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Josh<span>.</span>Bradley</a>
-      <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <!-- ========== PROJECTS ========== -->
-  <section class="section">
-    <div class="container">
-      <h1 class="section-title">Projects</h1>
-      <p class="section-subtitle">A showcase of my IT projects, home lab builds, and professional work.</p>
-
-      <div class="card-grid">
-
-        <!-- Project 1 -->
-        <div class="card">
-          <h3>🖥️ Unraid Home Lab</h3>
-          <p>A comprehensive home lab built on Unraid, featuring Docker containers, a media server (Plex/Jellyfin), network monitoring, and automated backups. The backbone of my home infrastructure.</p>
-          <div class="tags">
-            <span class="tag">Unraid</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Linux</span>
-            <span class="tag">Plex</span>
-          </div>
-          <p style="margin-top:16px;"><a href="project-unraid.html">View Details →</a></p>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JB</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
+    </nav>
 
-        <!-- Project 2 -->
-        <div class="card">
-          <h3>🔧 Client Repair Portfolio</h3>
-          <p>Extensive hands-on experience with hardware diagnostics, component-level repairs, OS installations, malware removal, and network troubleshooting through Geek Squad.</p>
-          <div class="tags">
-            <span class="tag orange">Hardware</span>
-            <span class="tag orange">OS Support</span>
-            <span class="tag orange">Malware Removal</span>
-          </div>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Projects</h1>
+            <p class="page-intro">A look at my hands-on IT work and home lab infrastructure.</p>
         </div>
+    </section>
 
-        <!-- Project 4 -->
-        <div class="card">
-          <h3>🏠 Home Network Overhaul</h3>
-          <p>Redesigned a residential network with VLAN segmentation, a dedicated guest network, Pi-hole DNS filtering, and centralized logging for improved security and performance.</p>
-          <div class="tags">
-            <span class="tag">VLAN</span>
-            <span class="tag">Pi-hole</span>
-            <span class="tag">Networking</span>
-          </div>
+    <section class="projects-list">
+        <div class="container">
+            <div class="project-card">
+                <h2>🖥️ Home Lab — Unraid Server</h2>
+                <p class="project-date">2024 – Present</p>
+                <p>Self-hosted home lab built on Unraid, running multiple services for personal and family use. This setup demonstrates practical experience with server administration, network configuration, and service management.</p>
+                <h3>Services & Setup</h3>
+                <ul class="project-details">
+                    <li><strong>Unraid OS</strong> — Custom-built server with Docker container management</li>
+                    <li><strong>Network Services</strong> — DNS, file sharing, and media management</li>
+                    <li><strong>Docker Containers</strong> — Multiple self-hosted applications managed via Docker Compose</li>
+                    <li><strong>Remote Access</strong> — Secure remote connectivity for home services</li>
+                </ul>
+                <br>
+                <a href="project-unraid.html" class="btn btn-primary">View Full Details →</a>
+            </div>
+
+            <div class="project-card">
+                <h2>🔧 Geek Squad — Consultation & Repair</h2>
+                <p class="project-date">2024 – Present</p>
+                <p>Diagnosing and repairing hardware and operating system issues for a wide range of clients. Removing viruses, troubleshooting network problems, and delivering clear, customer-focused tech support.</p>
+                <h3>Key Responsibilities</h3>
+                <ul class="project-details">
+                    <li><strong>Hardware Repair</strong> — Component-level diagnostics and replacement</li>
+                    <li><strong>OS Troubleshooting</strong> — Windows, macOS, and mobile platforms</li>
+                    <li><strong>Security</strong> — Virus and malware removal, system hardening</li>
+                    <li><strong>Network Support</strong> — Connectivity issues, router configuration</li>
+                    <li><strong>Customer Service</strong> — Clear communication of technical issues to non-technical clients</li>
+                </ul>
+            </div>
         </div>
+    </section>
 
-        <!-- Project 5 -->
-        <div class="card">
-          <h3>🍎 Apple Device Support</h3>
-          <p>Apple-certified support for Mac hardware and macOS — from diagnostics and data migration to OS upgrades and peripheral configuration.</p>
-          <div class="tags">
-            <span class="tag green">Apple Certified</span>
-            <span class="tag green">macOS</span>
-          </div>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Josh Bradley. All rights reserved.</p>
         </div>
-
-        <!-- Project 6 -->
-        <div class="card">
-          <h3>📊 Google IT Support Projects</h3>
-          <p>Completed the Google IT Support Professional Certificate with hands-on labs covering Linux, Python, networking, system administration, and security fundamentals.</p>
-          <div class="tags">
-            <span class="tag orange">Linux</span>
-            <span class="tag orange">Python</span>
-            <span class="tag orange">Security</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2024 Josh Bradley. Built with care. Hosted on GitHub Pages.</p>
-    </div>
-  </footer>
-
+    </footer>
 </body>
 </html>

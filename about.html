@@ -1,106 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Josh Bradley</title>
-  <meta name="description" content="About Josh Bradley — IT support specialist, Geek Squad agent, Apple and Google certified, home lab enthusiast based in Indianapolis, IN.">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Josh Bradley</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- ========== HEADER ========== -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Josh<span>.</span>Bradley</a>
-      <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="about.html" class="active">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <!-- ========== ABOUT ========== -->
-  <section class="section">
-    <div class="container">
-      <h1 class="section-title">About Me</h1>
-      <p class="section-subtitle">IT support specialist with a passion for technology, hardware, and home lab infrastructure.</p>
-
-      <div class="project-detail">
-        <h2>Who I Am</h2>
-        <p>I'm Josh Bradley, an IT support and repair specialist based in Indianapolis, Indiana. I currently work as a Consultation and Repair Agent at Geek Squad, where I diagnose client issues, repair hardware and operating systems, remove viruses, and troubleshoot networks.</p>
-        <p>Before Geek Squad, I worked as a Front Desk/IT Support role at Barkeepers, where I managed internal camera networks and provided general IT support and customer service. I hold both an Apple Certification and the Google IT Support Professional Certificate, and I completed a General Associates Degree at Vincennes University.</p>
-        <p>Outside of work, I'm passionate about home labbing and tinkering with electronics. My Unraid home lab is where I get to experiment with virtualization, Docker containers, network services, and automation — turning my passion for technology into a fully functional infrastructure.</p>
-        <p>I thrive in fast-paced environments and approach every problem with a hands-on, solution-oriented mindset. I value roles that combine technical work with customer interaction, and I'm always looking for ways to learn and grow in the IT field.</p>
-      </div>
-
-      <h2 class="section-title" style="margin-top:48px;">Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <h3>Consultation and Repair Agent</h3>
-          <p class="meta">Geek Squad · 2024 – Present</p>
-          <p>Diagnosing client hardware and software issues, performing component-level repairs, removing malware and viruses, reinstalling operating systems, and troubleshooting home and office networks.</p>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JB</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-        <div class="timeline-item">
-          <h3>Front Desk / IT Support</h3>
-          <p class="meta">Barkeepers · 2022 – 2024</p>
-          <p>Managed internal camera surveillance networks, provided IT support to staff, handled customer service, and maintained point-of-sale and networking equipment.</p>
-        </div>
-      </div>
+    </nav>
 
-      <h2 class="section-title" style="margin-top:48px;">Education &amp; Certifications</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <h3>General Associates Degree</h3>
-          <p class="meta">Vincennes University</p>
+    <section class="page-hero">
+        <div class="container">
+            <h1>About Me</h1>
+            <p class="page-intro">IT support specialist, home lab enthusiast, and problem solver based in Indianapolis.</p>
         </div>
-        <div class="timeline-item">
-          <h3>Apple Certification</h3>
-          <p class="meta">Apple Inc.</p>
-        </div>
-        <div class="timeline-item">
-          <h3>Google IT Support Professional Certificate</h3>
-          <p class="meta">Google / Coursera</p>
-        </div>
-      </div>
+    </section>
 
-      <h2 class="section-title" style="margin-top:48px;">Interests</h2>
-      <div class="skills-grid">
-        <div class="skill-item">
-          <div class="skill-icon">🔌</div>
-          <div>
-            <h4>Home Labbing</h4>
-            <p>Unraid, Docker, virtualization, network services</p>
-          </div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-icon">🔧</div>
-          <div>
-            <h4>Electronics</h4>
-            <p>Tinkering, building, and repairing hardware</p>
-          </div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-icon">🤿</div>
-          <div>
-            <h4>Scuba Diving</h4>
-            <p>Exploring underwater worlds in my free time</p>
-          </div>
-        </div>
-      </div>
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm Josh Bradley, an IT support and repair specialist based in Indianapolis, Indiana. I have a passion for hands-on technical work — whether it's diagnosing a tricky hardware issue, removing malware from a client's machine, or building out my home lab.</p>
+                    <p>Currently working at Geek Squad as a Consultation and Repair Agent, I diagnose client issues, repair hardware and operating systems, remove viruses, and troubleshoot networks. Before that, I spent two years at Barkeepers managing internal camera networks and providing IT support alongside customer service.</p>
+                    <p>Outside of work, I'm always tinkering with electronics and building out my home lab on Unraid. I love the challenge of figuring things out and finding practical solutions.</p>
+                </div>
+                <div class="about-info">
+                    <h3>Quick Facts</h3>
+                    <div class="info-item">
+                        <span class="info-label">Location</span>
+                        <span class="info-value">Indianapolis, IN</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Education</span>
+                        <span class="info-value">General Associates — Vincennes University</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Certifications</span>
+                        <span class="info-value">Apple, Google IT Support</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Current Role</span>
+                        <span class="info-value">Geek Squad — Consultation & Repair</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Interests</span>
+                        <span class="info-value">Home Lab, Scuba Diving, Electronics</span>
+                    </div>
+                </div>
+            </div>
 
-    </div>
-  </section>
+            <div class="timeline">
+                <h2 style="margin-top: 20px;">Experience</h2>
+                <div class="timeline-item">
+                    <span class="timeline-year">2024 – Present</span>
+                    <div class="timeline-content">
+                        <h4>Geek Squad — Consultation and Repair Agent</h4>
+                        <p>Diagnoses client issues, repairs hardware/OS, removes viruses, and troubleshoots networks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">2022 – 2024</span>
+                    <div class="timeline-content">
+                        <h4>Barkeepers — Front Desk / IT Support</h4>
+                        <p>Managed internal camera networks and provided general IT support and customer service.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2024 Josh Bradley. Built with care. Hosted on GitHub Pages.</p>
-    </div>
-  </footer>
-
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Josh Bradley. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
