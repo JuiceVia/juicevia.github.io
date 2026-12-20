@@ -38,7 +38,6 @@
                 <img src="images/screenshot-unraid-dashboard.png" alt="Unraid Dashboard" class="project-screenshot">
 
                 <h2>Jellyfin Media Server</h2>
-                <p>Here is an example of one the services I run called Jellyfin and how I configured it.</p>
                 <p>Jellyfin is a free, open-source media streaming platform that serves as the centerpiece of my home lab. It's self-hosted on the Unraid server and accessible locally via <code>jellyfin.jucevia.net</code> — no subscriptions, no ads, just full control over the media library.</p>
                 <img src="images/screenshot-jellyfin-container.png" alt="Jellyfin Docker Container Configuration" class="project-screenshot">
 
@@ -47,13 +46,17 @@
                 <img src="images/screenshot-nginx-proxy.png" alt="Nginx Proxy Host Configuration" class="project-screenshot">
 
                 <h2>Pi-hole DNS Filtering</h2>
-                <p>Pi-hole runs as the network-wide DNS sinkhole, blocking ads and trackers at the source. The dashboard shows real-time query statistics. Every device on the local network benefits from ad-free browsing automatically.</p>
+                <p>Pi-hole runs as the network-wide DNS sinkhole, blocking ads and trackers at the source. The dashboard shows real-time query statistics — over 157K queries processed with 20.8% blocked. Every device on the local network benefits from ad-free browsing automatically.</p>
                 <img src="images/screenshot-pihole-dashboard.png" alt="Pi-hole Dashboard" class="project-screenshot">
 
                 <h2>Local DNS Resolution</h2>
                 <p>Pi-hole's Local DNS and CNAME records resolve custom domain names to the Unraid server's internal IP (<code>20.20.20.8</code>). For example, <code>jellyfin.jucevia.net</code> CNAMEs to <code>npm.jucevia.net</code>, which resolves to the server — all within the local network, no external DNS needed.</p>
                 <img src="images/screenshot-pihole-dns.png" alt="Pi-hole Local DNS Settings" class="project-screenshot">
                 <img src="images/screenshot-pihole-cname.png" alt="Pi-hole Local CNAME Records" class="project-screenshot">
+
+                <h2>End-to-End Access</h2>
+                <p>The full stack works together — Pi-hole resolves the domain, Nginx Proxy Manager routes the request to the correct container, and Jellyfin serves the media library. Accessing <code>jellyfin.jucevia.net</code> from any device on the network works seamlessly, no IP addresses or port numbers needed.</p>
+                <img src="images/screenshot-jellyfin-access.png" alt="Jellyfin accessed via jellyfin.jucevia.net" class="project-screenshot">
 
                 <h2>What I've Learned</h2>
                 <p>Hands-on experience with Linux administration, Docker container orchestration, reverse proxy configuration, network-wide DNS filtering, and self-hosted service management — all running on a single Unraid server.</p>
