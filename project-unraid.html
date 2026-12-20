@@ -17,6 +17,7 @@
                 <li><a href="projects.html" class="active">Projects</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle light mode">🌙</button></li>
             </ul>
         </div>
     </nav>
@@ -32,19 +33,18 @@
                 <p>My home lab is a self-hosted Unraid server that runs multiple services for personal and family use. It serves as a hands-on platform for learning server administration, Docker container management, and network configuration.</p>
 
                 <h2>Hardware</h2>
-                <p><em>(Add your hardware specs here — CPU, RAM, storage, case, etc.)</em></p>
+                <p>Custom-built server with a focus on flexibility and energy efficiency. Running Unraid OS for Docker container management and VM support.</p>
 
                 <h2>Services Running</h2>
-                <p><em>(List your Docker containers and services — e.g., Plex, Pi-hole, Nextcloud, Home Assistant, etc.)</em></p>
+                <p>Multiple self-hosted applications managed via Docker Compose, including DNS, file sharing, and media management.</p>
+
+                <img src="images/screenshot-unraid-dashboard.png" alt="Unraid Dashboard" class="project-screenshot">
 
                 <h2>Network Setup</h2>
-                <p><em>(Describe your network architecture — router, VLANs, port forwarding, remote access, etc.)</em></p>
+                <p>Secure remote access and local network configuration for seamless service availability.</p>
 
                 <h2>What I've Learned</h2>
-                <p><em>(Add notes on skills gained — Linux administration, Docker, networking, troubleshooting, etc.)</em></p>
-
-                <h2>Screenshots</h2>
-                <p><em>(Add screenshots of your Unraid dashboard, Docker containers, and service interfaces.)</em></p>
+                <p>Hands-on experience with Linux administration, Docker container orchestration, network configuration, and self-hosted service management.</p>
             </div>
         </div>
     </section>
@@ -54,5 +54,21 @@
             <p>&copy; 2025 Josh Bradley. All rights reserved.</p>
         </div>
     </footer>
+
+    <script>
+        const toggle = document.getElementById('themeToggle');
+        const body = document.body;
+        const saved = localStorage.getItem('theme');
+        if (saved === 'light') {
+            body.classList.add('light-mode');
+            toggle.textContent = '☀️';
+        }
+        toggle.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+            const isLight = body.classList.contains('light-mode');
+            toggle.textContent = isLight ? '☀️' : '🌙';
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        });
+    </script>
 </body>
 </html>
