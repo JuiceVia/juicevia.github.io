@@ -403,8 +403,9 @@ body.light-mode .theme-toggle {
 .particle {
     position: absolute;
     border-radius: 50%;
-    background: rgba(124, 106, 255, 0.15);
+    background: rgba(124, 106, 255, 0.35);
     animation: float linear infinite;
+    box-shadow: 0 0 6px rgba(124, 106, 255, 0.15);
 }
 
 @keyframes float {

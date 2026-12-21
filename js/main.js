@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         for (let i = 0; i < count; i++) {
             const p = document.createElement('div');
             p.className = 'particle';
-            const size = Math.random() * 4 + 2;
+            const size = Math.random() * 6 + 3;
             p.style.width = size + 'px';
             p.style.height = size + 'px';
             p.style.left = Math.random() * 100 + '%';
@@ -34,8 +34,8 @@ document.addEventListener('DOMContentLoaded', () => {
             p.style.animationDuration = (Math.random() * 12 + 8) + 's';
             p.style.animationDelay = (Math.random() * 10) + 's';
             p.style.background = Math.random() > 0.5
-                ? 'rgba(124, 106, 255, 0.12)'
-                : 'rgba(0, 212, 170, 0.10)';
+                ? 'rgba(124, 106, 255, 0.35)'
+                : 'rgba(0, 212, 170, 0.30)';
             particlesContainer.appendChild(p);
         }
     }
