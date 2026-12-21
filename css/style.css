@@ -722,6 +722,14 @@ section h2::after {
     align-items: start;
 }
 
+.about-portrait {
+    width: 100%;
+    max-width: 420px;
+    border-radius: var(--radius-md);
+    margin-bottom: 24px;
+    display: block;
+}
+
 .about-text p {
     color: var(--text-secondary);
     margin-bottom: 20px;
