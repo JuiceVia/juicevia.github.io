@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Josh Bradley</title>
+    <meta name="description" content="Contact Josh Bradley — IT support specialist in Indianapolis, Indiana. Get in touch for consultation, repair, or network setup inquiries.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
 <body>
     <nav class="navbar">
         <div class="container nav-container">
@@ -59,7 +60,7 @@
 
                 <div class="contact-form-card">
                     <h3>Send a Message</h3>
-                    <form action="mailto:contact@juicevia.net" method="post" enctype="text/plain">
+                    <form action="https://formspree.io/f/your-form-id" method="POST">
                         <div class="form-group">
                             <label for="name">Name</label>
                             <input type="text" id="name" name="name" placeholder="Your name" required>
@@ -81,28 +82,9 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Josh Bradley. All rights reserved.</p>
+            <p>&copy; 2026 Josh Bradley. All rights reserved.</p>
         </div>
     </footer>
 
-</body>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const toggle = document.getElementById('themeToggle');
-            if (!toggle) return;
-            const body = document.body;
-            const saved = localStorage.getItem('theme');
-            if (saved === 'light') {
-                body.classList.add('light-mode');
-                toggle.textContent = '☀️';
-            }
-            toggle.addEventListener('click', (e) => {
-                e.preventDefault();
-                body.classList.toggle('light-mode');
-                const isLight = body.classList.contains('light-mode');
-                toggle.textContent = isLight ? '☀️' : '🌙';
-                localStorage.setItem('theme', isLight ? 'light' : 'dark');
-            });
-        });
-    </script>
+    <script src="js/main.js"></script>
 </html>
