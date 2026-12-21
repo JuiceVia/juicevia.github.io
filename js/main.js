@@ -18,4 +18,25 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.textContent = isLight ? '☀️' : '🌙';
         localStorage.setItem('theme', isLight ? 'light' : 'dark');
     });
+
+    // Hero particles
+    const particlesContainer = document.getElementById('heroParticles');
+    if (particlesContainer) {
+        const count = window.innerWidth < 768 ? 12 : 25;
+        for (let i = 0; i < count; i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            const size = Math.random() * 4 + 2;
+            p.style.width = size + 'px';
+            p.style.height = size + 'px';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.bottom = '-' + (Math.random() * 20) + '%';
+            p.style.animationDuration = (Math.random() * 12 + 8) + 's';
+            p.style.animationDelay = (Math.random() * 10) + 's';
+            p.style.background = Math.random() > 0.5
+                ? 'rgba(124, 106, 255, 0.12)'
+                : 'rgba(0, 212, 170, 0.10)';
+            particlesContainer.appendChild(p);
+        }
+    }
 });
