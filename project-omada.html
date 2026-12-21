@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omada Network Setup | Josh Bradley</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JB</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button type="button" class="theme-toggle" id="themeToggle" title="Toggle light mode">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-detail">
+        <div class="container">
+            <a href="projects.html" class="back-link">← Back to Projects</a>
+            <h1>🌐 Omada Network Setup</h1>
+            <p class="project-date">2024 – Present</p>
+
+            <div class="project-body">
+                <h2>Overview</h2>
+                <p>Enterprise-grade network infrastructure built around TP-Link Omada hardware, managing the entire home network from a single controller. The setup includes dual WAN failover, VLAN segmentation for IoT device isolation, and centralized management of all network devices.</p>
+
+                <h2>Network Topology</h2>
+                <p>The Omada Controller manages the full network topology — from dual WAN connections through the gateway and switch to wireless access points and client groups. Everything is monitored and configured from a single dashboard.</p>
+                <img src="images/screenshot-omada-topology.png" alt="Omada Network Topology" class="project-screenshot">
+
+                <h2>Dashboard & Site Management</h2>
+                <p>The Omada dashboard provides a real-time overview of all sites, devices, and network health. Cloud Access ensures remote management is always available, even when away from home.</p>
+                <img src="images/screenshot-omada-dashboard.png" alt="Omada Dashboard" class="project-screenshot">
+
+                <h2>VLAN Segmentation — IoT Network</h2>
+                <p>To keep IoT devices (smart lights, sensors, cameras) separate from the main LAN, I created a dedicated IoT VLAN (<code>20.20.30.0/24</code>). This VLAN has its own DHCP pool, subnet mask, and gateway — completely isolated from the main network (<code>20.20.20.0/24</code>). IoT devices can reach the internet but cannot initiate connections to the main LAN, preventing potential security risks from less-secure smart devices.</p>
+                <img src="images/screenshot-omada-iot-vlan.png" alt="IoT VLAN Configuration" class="project-screenshot">
+
+                <h2>Access Control Rules</h2>
+                <p>Omada's built-in Access Control enforces the VLAN isolation policy with granular rules:</p>
+                <ul>
+                    <li><strong>Rule 1 (IoT → LAN):</strong> Deny — IoT VLAN cannot initiate connections to the main LAN</li>
+                    <li><strong>Rule 2 (IoT → Home):</strong> Deny — IoT VLAN cannot reach the Home IP group</li>
+                    <li><strong>Rule 3 (Home → IoT):</strong> Permit — Main LAN devices can reach IoT devices for management</li>
+                </ul>
+                <p>This one-way isolation ensures IoT devices can't compromise the main network while still allowing Home Assistant and other management tools to communicate with them.</p>
+                <img src="images/screenshot-omada-access-rules.png" alt="Omada Access Control Rules" class="project-screenshot">
+
+                <h2>Wireless Network Configuration</h2>
+                <p>Two SSIDs are configured — one for the main network and one specifically for IoT devices. The IoT SSID is tagged to VLAN 2, ensuring any device connecting to it is automatically placed on the isolated IoT subnet. Both SSIDs broadcast on 2.4 GHz and 5 GHz bands across all access points.</p>
+                <img src="images/screenshot-omada-wireless-networks.png" alt="Omada Wireless Networks" class="project-screenshot">
+
+                <h2>What I've Learned</h2>
+                <p>Hands-on experience with enterprise network design, VLAN segmentation, access control policies, dual WAN failover, and centralized network management — all running on affordable TP-Link Omada hardware managed through a single controller interface.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Josh Bradley. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.getElementById('themeToggle');
+            if (!toggle) return;
+            const body = document.body;
+            const saved = localStorage.getItem('theme');
+            if (saved === 'light') {
+                body.classList.add('light-mode');
+                toggle.textContent = '☀️';
+            }
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                body.classList.toggle('light-mode');
+                const isLight = body.classList.contains('light-mode');
+                toggle.textContent = isLight ? '☀️' : '🌙';
+                localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            });
+        });
+    </script>
+</html>
